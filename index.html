@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>3D Shape Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <i><h1>3D Shape Calculator</h1></i>
+
+    <!-- Sphere -->
+    <section>
+      <i><h2>Cube</h2></i>
+      <label>Enter Side of Cube: </label>
+      <input id="cubeSide" type="number" step="any" /><br />
+      <button onclick="calcCube()">Calculate Cube</button>
+      <p id="resultCube"></p>
+    </section>
+
+    <!-- Cylinder -->
+    <section>
+      <i><h2>Cylinder</h2></i>
+      <label>Enter Radius: </label>
+      <input id="cylRadius" type="number" step="any" /><br />
+      <label>Enter Height: </label>
+      <input id="cylHeight" type="number" step="any" /><br />
+      <button onclick="calcCylinder()">Calculate Cylinder</button>
+      <p id="resultCylinder"></p>
+    </section>
+
+    <!-- Cuboid -->
+    <section>
+      <i><h2>Cuboid</h2></i>
+      <label>Enter Length: </label>
+      <input id="cuboidLength" type="number" step="any" /><br />
+      <label>Enter Width: </label>
+      <input id="cuboidWidth" type="number" step="any" /><br />
+      <label>Enter Height: </label>
+      <input id="cuboidHeight" type="number" step="any" /><br />
+      <button onclick="calcCuboid()">Calculate Cuboid</button>
+      <p id="resultCuboid"></p>
+    </section>
+
+    <!-- Cone -->
+    <section>
+      <i><h2>Cone</h2></i>
+      <label>Enter Radius: </label>
+      <input id="coneRadius" type="number" step="any" /><br />
+      <label>Enter Height: </label>
+      <input id="coneHeight" type="number" step="any" /><br />
+      <button onclick="calcCone()">Calculate Cone</button>
+      <p id="resultCone"></p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
